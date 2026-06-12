@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giselli Cordeiro | Nutricionista — Emagrecimento e Definição em Limeira SP</title>
+  <meta name="description" content="Nutricionista Giselli Cordeiro, especialista em emagrecimento e definição. Atendimento presencial em Limeira-SP e online com IA. CRN 3 49270." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Giselli Cordeiro | Nutricionista — Emagrecimento com Ciência e Cuidado" />
+  <meta property="og:description" content="Planos alimentares personalizados, bioimpedância e acompanhamento online com IA. Atendimento em Limeira-SP e todo o Brasil." />
+  <meta property="og:image" content="https://mutrevisan.github.io/gisellicordeiro/perfil.webp" />
+  <meta property="og:url" content="https://mutrevisan.github.io/gisellicordeiro/" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" /></noscript>
+
+  <style>
+    :root {
+      --dourado:     #B8882A;
+      --dourado-claro: #D4A84B;
+      --marrom:      #7A5C1E;
+      --verde:       #4A7C3F;
+      --verde-claro: #6BA05A;
+      --fundo:       #FAFAF7;
+      --fundo-alt:   #F4F2EC;
+      --texto:       #2C2C2C;
+      --texto-leve:  #6B6B6B;
+      --branco:      #FFFFFF;
+    }
+
+    * { margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--fundo);
+      color: var(--texto);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(250, 250, 247, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(184,136,42,0.15);
+      padding: 0 32px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-info {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1.3;
+    }
+
+    .nav-nome {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--marrom);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-crn {
+      font-size: 0.72rem;
+      color: var(--texto-leve);
+      letter-spacing: 0.06em;
+    }
+
+    .btn-agendar {
+      background: var(--dourado);
+      color: var(--branco);
+      text-decoration: none;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 9px 18px;
+      border-radius: 4px;
+      transition: background 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-agendar:hover {
+      background: var(--marrom);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      padding-top: 68px;
+      min-height: 100vh;
+      display: flex;
+      align-items: stretch;
+    }
+
+    .hero-inner {
+      display: flex;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    .hero-foto {
+      flex: 0 0 44%;
+      display: flex;
+      align-items: flex-end;
+      padding-bottom: 0;
+    }
+
+    .hero-foto-wrapper {
+      width: 100%;
+      position: relative;
+    }
+
+    /* Ornamento decorativo atrás do container */
+    .hero-foto-wrapper::before {
+      content: '';
+      position: absolute;
+      inset: -14px -14px 14px 14px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(212,168,75,0.18) 0%, rgba(74,124,63,0.10) 100%);
+      z-index: 0;
+    }
+
+    .hero-foto-container {
+      width: 100%;
+      position: relative;
+      z-index: 1;
+      border-radius: 18px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #EDE8DE 0%, #DDD5C4 100%);
+      box-shadow:
+        0 4px 24px rgba(122,92,30,0.10),
+        0 1px 4px rgba(122,92,30,0.06);
+    }
+
+    /* Fade suave na base da foto */
+    .hero-foto-container::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 28%;
+      background: linear-gradient(to top, rgba(237,232,222,0.55) 0%, transparent 100%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .hero-foto-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Logo sobreposto — canto inferior direito da foto */
+    .hero-logo-overlay {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      z-index: 10;
+      background: rgba(250,250,247,0.90);
+      backdrop-filter: blur(6px);
+      border-radius: 10px;
+      padding: 10px 14px;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.10);
+    }
+
+    .hero-logo-overlay img {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+
+    .hero-texto {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 60px 0 60px 64px;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--verde);
+      margin-bottom: 16px;
+    }
+
+    .hero-titulo {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1.18;
+      color: var(--marrom);
+      margin-bottom: 24px;
+    }
+
+    .hero-titulo em {
+      font-style: italic;
+      color: var(--dourado);
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--texto-leve);
+      max-width: 420px;
+      margin-bottom: 36px;
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--dourado);
+      color: var(--branco);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.05em;
+      padding: 16px 32px;
+      border-radius: 6px;
+      width: fit-content;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+
+    .hero-cta:hover {
+      background: var(--marrom);
+      transform: translateY(-2px);
+    }
+
+    .hero-cta svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    /* ── DIVISOR FOLHA ── */
+    .divisor {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 12px 0;
+    }
+
+    .divisor-linha {
+      height: 1px;
+      width: 80px;
+      background: linear-gradient(90deg, transparent, var(--dourado-claro));
+    }
+
+    .divisor-linha.rev {
+      background: linear-gradient(90deg, var(--dourado-claro), transparent);
+    }
+
+    .divisor svg {
+      color: var(--verde);
+    }
+
+    /* ── SEÇÕES GERAIS ── */
+    section {
+      padding: 80px 24px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--verde);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .section-titulo {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 2.8vw, 2.6rem);
+      font-weight: 600;
+      color: var(--marrom);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    /* ── SERVIÇOS ── */
+    .servicos {
+      background: var(--fundo-alt);
+    }
+
+    .servicos-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .servico-card {
+      background: var(--branco);
+      border-radius: 10px;
+      padding: 40px 32px;
+      border-top: 3px solid var(--dourado);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .servico-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.09);
+    }
+
+    .servico-icone {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--dourado-claro), var(--dourado));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .servico-icone svg {
+      width: 24px;
+      height: 24px;
+      color: white;
+    }
+
+    .servico-titulo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--marrom);
+      margin-bottom: 12px;
+    }
+
+    .servico-desc {
+      font-size: 0.92rem;
+      color: var(--texto-leve);
+      line-height: 1.65;
+    }
+
+    /* ── QUEM SOU EU ── */
+    .quem {
+      background: var(--fundo);
+    }
+
+    .quem-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .quem-foto-container {
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--fundo-alt);
+    }
+
+    .quem-foto-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .quem-texto .section-titulo {
+      margin-bottom: 24px;
+    }
+
+    .quem-p {
+      font-size: 1rem;
+      color: var(--texto-leve);
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .quem-destaques {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .quem-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--texto);
+    }
+
+    .quem-item::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--dourado);
+      flex-shrink: 0;
+      margin-top: 7px;
+    }
+
+    /* ── IA ONLINE ── */
+    .ia-section {
+      background: linear-gradient(135deg, var(--marrom) 0%, #4A3010 100%);
+      color: var(--branco);
+    }
+
+    .ia-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .ia-texto .section-eyebrow {
+      color: var(--dourado-claro);
+    }
+
+    .ia-texto .section-titulo {
+      color: var(--branco);
+    }
+
+    .ia-texto em {
+      font-style: italic;
+      color: var(--dourado-claro);
+    }
+
+    .ia-p {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    .ia-lista {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .ia-lista li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .ia-lista li::before {
+      content: '✓';
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--dourado);
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .btn-cta-branco {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--branco);
+      color: var(--marrom);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      padding: 14px 28px;
+      border-radius: 6px;
+      width: fit-content;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+
+    .btn-cta-branco:hover {
+      background: var(--dourado-claro);
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .ia-foto-container {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .ia-foto-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ── RESULTADOS ── */
+    .resultados {
+      background: var(--fundo-alt);
+      text-align: center;
+    }
+
+    .resultados-header {
+      margin-bottom: 56px;
+    }
+
+    .resultados-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-bottom: 56px;
+    }
+
+    .resultado-card {
+      background: var(--branco);
+      border-radius: 10px;
+      padding: 40px 28px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+    }
+
+    .resultado-icone {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+
+    .resultado-titulo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--marrom);
+      margin-bottom: 10px;
+    }
+
+    .resultado-desc {
+      font-size: 0.9rem;
+      color: var(--texto-leve);
+      line-height: 1.65;
+    }
+
+    /* ── LOCALIZAÇÃO ── */
+    .local {
+      background: var(--fundo);
+      text-align: center;
+    }
+
+    .local .section-titulo {
+      margin-bottom: 12px;
+    }
+
+    .local-p {
+      color: var(--texto-leve);
+      font-size: 1rem;
+      margin-bottom: 48px;
+    }
+
+    .local-endereco {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--fundo-alt);
+      border: 1px solid rgba(184,136,42,0.25);
+      border-radius: 8px;
+      padding: 18px 28px;
+      font-size: 0.95rem;
+      color: var(--texto);
+      margin-bottom: 40px;
+    }
+
+    .local-endereco svg {
+      color: var(--dourado);
+      flex-shrink: 0;
+    }
+
+    .local-cta {
+      display: block;
+      margin-top: 32px;
+    }
+
+    /* ── CTA FINAL ── */
+    .cta-final {
+      background: linear-gradient(135deg, var(--verde) 0%, #2E5A25 100%);
+      text-align: center;
+      padding: 100px 24px;
+    }
+
+    .cta-final .section-titulo {
+      color: var(--branco);
+      margin-bottom: 20px;
+    }
+
+    .cta-final p {
+      color: rgba(255,255,255,0.8);
+      font-size: 1.05rem;
+      max-width: 500px;
+      margin: 0 auto 40px;
+    }
+
+    .btn-cta-dourado {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--dourado);
+      color: var(--branco);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.05em;
+      padding: 18px 36px;
+      border-radius: 6px;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+
+    .btn-cta-dourado:hover {
+      background: var(--dourado-claro);
+      transform: translateY(-2px);
+    }
+
+    /* ── RODAPÉ ── */
+    footer {
+      background: #1A1A1A;
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+    }
+
+    footer strong {
+      color: rgba(255,255,255,0.7);
+    }
+
+    /* ── ANIMAÇÕES ── */
+    .animar {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .animar.visivel {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-inner {
+        flex-direction: column;
+        padding: 0;
+      }
+
+      .hero-foto {
+        flex: none;
+        width: 100%;
+        padding: 20px 20px 0;
+      }
+
+      .hero-foto-wrapper::before {
+        inset: -10px -10px 10px 10px;
+      }
+
+      .hero-foto-container {
+        border-radius: 14px;
+      }
+
+      .hero-logo-overlay {
+        bottom: 14px;
+        right: 14px;
+        padding: 8px 12px;
+      }
+
+      .hero-logo-overlay img {
+        height: 28px;
+      }
+
+      .hero-texto {
+        padding: 40px 24px 56px;
+      }
+
+      .hero-desc {
+        max-width: 100%;
+      }
+
+      .servicos-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .quem-inner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .ia-inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .ia-foto-container {
+        order: -1;
+      }
+
+      .resultados-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .nav-info {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animar {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-info">
+      <span class="nav-nome">Giselli Cordeiro</span>
+      <span class="nav-crn">Nutricionista · CRN 3 49270</span>
+    </div>
+    <a href="https://wa.me/5519982672696?text=Olá%20Giselli,%20gostaria%20de%20agendar%20uma%20consulta!" class="btn-agendar" target="_blank" rel="noopener">
+      Agendar consulta
+    </a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-foto">
+        <div class="hero-foto-wrapper">
+          <div class="hero-foto-container">
+            <img src="perfil2.jpg" alt="Nutricionista Giselli Cordeiro" />
+          </div>
+          <div class="hero-logo-overlay">
+            <img src="logo.webp" alt="Giselli Cordeiro Nutricionista" />
+          </div>
+        </div>
+      </div>
+      <div class="hero-texto animar">
+        <span class="hero-eyebrow">Nutricionista · CRN 3 49270</span>
+        <h1 class="hero-titulo">
+          Emagrecimento com <em>ciência,</em><br>
+          cuidado e resultado real
+        </h1>
+        <p class="hero-desc">
+          Planos alimentares personalizados para quem quer emagrecer de verdade, sem dietas genéricas, sem sofrimento. Atendimento presencial em Limeira-SP e online para todo o Brasil.
+        </p>
+        <a href="https://wa.me/5519982672696?text=Olá%20Giselli,%20gostaria%20de%20agendar%20uma%20consulta!" class="hero-cta" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Quero agendar minha consulta
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos">
+    <div class="container">
+      <div class="servicos-header animar">
+        <span class="section-eyebrow">O que ofereço</span>
+        <h2 class="section-titulo">Serviços pensados para <em style="font-style:italic;color:var(--dourado)">você</em></h2>
+      </div>
+      <div class="servicos-grid">
+        <div class="servico-card animar">
+          <div class="servico-icone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/>
+            </svg>
+          </div>
+          <h3 class="servico-titulo">Atendimento Presencial e Online</h3>
+          <p class="servico-desc">Consulta completa com avaliação nutricional, anamnese detalhada e elaboração do plano alimentar. Presencial em Limeira-SP ou online de onde você estiver.</p>
+        </div>
+        <div class="servico-card animar" style="transition-delay: 0.1s">
+          <div class="servico-icone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="servico-titulo">Dietas Personalizadas</h3>
+          <p class="servico-desc">Planos alimentares criados do zero para o seu corpo, rotina e objetivos. Sem receitas prontas, sem restrições desnecessárias. Ciência aplicada ao seu dia a dia.</p>
+        </div>
+        <div class="servico-card animar" style="transition-delay: 0.2s">
+          <div class="servico-icone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+            </svg>
+          </div>
+          <h3 class="servico-titulo">Bioimpedância</h3>
+          <p class="servico-desc">Análise precisa da composição corporal: percentual de gordura, massa muscular e muito mais. Dados reais para acompanhar sua evolução com clareza.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM SOU EU -->
+  <section class="quem">
+    <div class="container">
+      <div class="quem-inner">
+        <div class="quem-foto-container animar">
+          <img src="quemsoueu.webp" alt="Giselli Cordeiro - Quem sou eu" />
+        </div>
+        <div class="quem-texto animar" style="transition-delay: 0.15s">
+          <span class="section-eyebrow">Prazer, sou a Giselli</span>
+          <h2 class="section-titulo">Nutrição que transforma de verdade</h2>
+          <p class="quem-p">
+            Sou nutricionista clínica com 10 anos de experiência, especialista em emagrecimento e definição. Pós-graduada e sempre atualizada, acredito que resultados reais nascem da combinação entre ciência, acolhimento e equilíbrio.
+          </p>
+          <p class="quem-p">
+            Eliminei 14kg com o meu próprio método e sei exatamente o que funciona, o que não funciona e, principalmente, o que é sustentável a longo prazo.
+          </p>
+          <div class="quem-destaques">
+            <div class="quem-item">10 anos de experiência em Nutrição Clínica</div>
+            <div class="quem-item">Especialista em Emagrecimento e Definição</div>
+            <div class="quem-item">Pós-graduada e sempre atualizada</div>
+            <div class="quem-item">Eliminou 14kg com o próprio método</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATENDIMENTO ONLINE COM IA -->
+  <section class="ia-section">
+    <div class="container">
+      <div class="ia-inner">
+        <div class="ia-texto animar">
+          <span class="section-eyebrow">Inovação no atendimento</span>
+          <h2 class="section-titulo">Tecnologia e <em>inteligência artificial</em> a favor do seu corpo</h2>
+          <p class="ia-p">
+            No atendimento online, utilizo inteligência artificial para analisar a composição corporal através de fotos, estimando percentual de gordura e massa muscular com muito mais precisão, mesmo à distância.
+          </p>
+          <ul class="ia-lista">
+            <li>Análise corporal por fotos com IA</li>
+            <li>Acompanhamento de evolução preciso</li>
+            <li>Plano alimentar ajustado com assertividade</li>
+            <li>Resultados reais de qualquer lugar do Brasil</li>
+          </ul>
+          <a href="https://wa.me/5519982672696?text=Olá%20Giselli,%20quero%20saber%20mais%20sobre%20o%20atendimento%20online!" class="btn-cta-branco" target="_blank" rel="noopener">
+            Saiba mais sobre o online
+          </a>
+        </div>
+        <div class="ia-foto-container animar" style="transition-delay: 0.15s">
+          <img src="perfil.webp" alt="Giselli Cordeiro atendimento online" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADOS / VALORES -->
+  <section class="resultados">
+    <div class="container">
+      <div class="resultados-header animar">
+        <span class="section-eyebrow">O que vai mudar</span>
+        <h2 class="section-titulo">Resultados que vão além do peso</h2>
+      </div>
+      <div class="resultados-grid">
+        <div class="resultado-card animar">
+          <div class="resultado-icone">🌟</div>
+          <h3 class="resultado-titulo">Autoestima restaurada</h3>
+          <p class="resultado-desc">Quando o corpo muda, a forma como você se enxerga também muda. Recupere a confiança que você merece.</p>
+        </div>
+        <div class="resultado-card animar" style="transition-delay: 0.1s">
+          <div class="resultado-icone">🤍</div>
+          <h3 class="resultado-titulo">Amor-próprio resgatado</h3>
+          <p class="resultado-desc">Emagrecimento feito com cuidado e acolhimento transforma não só o corpo, mas a relação que você tem com ele.</p>
+        </div>
+        <div class="resultado-card animar" style="transition-delay: 0.2s">
+          <div class="resultado-icone">⚖️</div>
+          <h3 class="resultado-titulo">Equilíbrio duradouro</h3>
+          <p class="resultado-desc">Nutrição vai além do prato. É sobre rotina, descanso, movimento e qualidade de vida. Isso é o que ensinamos aqui.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section class="local">
+    <div class="container">
+      <span class="section-eyebrow animar">Onde nos encontrar</span>
+      <h2 class="section-titulo animar">Limeira-SP · Atendimento presencial e online</h2>
+      <p class="local-p animar">Clínica localizada no coração de Limeira, com estacionamento e fácil acesso.</p>
+      <div class="local-endereco animar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+        R. Paraíba, 929 · Vila Claudia, Limeira - SP · CEP 13480-560
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <div class="container">
+      <div class="animar">
+        <h2 class="section-titulo">Pronta para começar sua transformação?</h2>
+        <p>Entre em contato agora e agende sua consulta. Presencial em Limeira ou online de onde você estiver.</p>
+        <a href="https://wa.me/5519982672696?text=Olá%20Giselli,%20gostaria%20de%20agendar%20uma%20consulta!" class="btn-cta-dourado" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Falar no WhatsApp agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <strong>Giselli Cordeiro</strong> · Nutricionista · CRN 3 49270 · &copy; 2025 Todos os direitos reservados
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('visivel');
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.animar').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
